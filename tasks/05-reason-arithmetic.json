@@ -1,0 +1,9 @@
+{
+  "id": "05-reason-arithmetic",
+  "category": "reasoning",
+  "prompt": "Anna has 12 apples. She gives Bob a third of them, then eats 2 of what she has left. How many apples does Anna have now? Reply with the final number only.",
+  "scorer": {
+    "type": "text_contains",
+    "needle": "6"
+  }
+}

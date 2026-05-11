@@ -1,0 +1,21 @@
+{
+  "id": "01-tool-calculator-add",
+  "category": "tool-calling",
+  "prompt": "Compute 1234 plus 5678 by calling the calculator tool. Do not compute the answer yourself.",
+  "tools": [
+    {
+      "name": "calculator",
+      "description": "Evaluate a math expression and return the result.",
+      "input_schema": {
+        "type": "object",
+        "properties": { "expression": { "type": "string" } },
+        "required": ["expression"]
+      }
+    }
+  ],
+  "scorer": {
+    "type": "tool_called_with_args",
+    "tool": "calculator",
+    "args_contain_substrings": ["1234", "5678"]
+  }
+}

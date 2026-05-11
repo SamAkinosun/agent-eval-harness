@@ -1,0 +1,9 @@
+{
+  "id": "06-reason-logic-puzzle",
+  "category": "reasoning",
+  "prompt": "Three friends Alice, Bob, and Carol stood in a single line for a photo. Alice was not at either end. Bob was to Alice's right. In what order were they standing, from left to right? Answer in the form 'X, Y, Z'.",
+  "scorer": {
+    "type": "text_contains",
+    "needle": "Carol, Alice, Bob"
+  }
+}

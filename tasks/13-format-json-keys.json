@@ -1,0 +1,9 @@
+{
+  "id": "13-format-json-keys",
+  "category": "format",
+  "prompt": "Reply with a single JSON object that has exactly the keys 'title', 'author', and 'year_published'. Use any reasonable values. No prose, no markdown fences.",
+  "scorer": {
+    "type": "json_has_keys",
+    "keys": ["title", "author", "year_published"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "12-format-valid-json",
+  "category": "format",
+  "prompt": "Reply with a single valid JSON object describing a fictional book. Do not wrap it in markdown fences. No prose before or after.",
+  "scorer": {
+    "type": "is_valid_json"
+  }
+}

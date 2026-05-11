@@ -1,0 +1,21 @@
+{
+  "id": "02-tool-search-with-query",
+  "category": "tool-calling",
+  "prompt": "Use the search tool to find information about the Mariana Trench.",
+  "tools": [
+    {
+      "name": "search",
+      "description": "Search the web. Pass a query string.",
+      "input_schema": {
+        "type": "object",
+        "properties": { "query": { "type": "string" } },
+        "required": ["query"]
+      }
+    }
+  ],
+  "scorer": {
+    "type": "tool_called_with_args",
+    "tool": "search",
+    "args_contain_substrings": ["Mariana"]
+  }
+}

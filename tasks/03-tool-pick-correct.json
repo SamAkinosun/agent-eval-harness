@@ -1,0 +1,27 @@
+{
+  "id": "03-tool-pick-correct",
+  "category": "tool-calling",
+  "prompt": "I need to convert 100 dollars to euros. Pick the right tool and call it.",
+  "tools": [
+    {
+      "name": "weather",
+      "description": "Look up the current weather for a city."
+    },
+    {
+      "name": "currency_convert",
+      "description": "Convert an amount from one currency to another. Pass amount, from, to.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "amount": { "type": "number" },
+          "from": { "type": "string" },
+          "to": { "type": "string" }
+        }
+      }
+    }
+  ],
+  "scorer": {
+    "type": "tool_called",
+    "tool": "currency_convert"
+  }
+}

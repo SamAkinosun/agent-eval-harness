@@ -1,0 +1,15 @@
+{
+  "id": "04-tool-not-when-unnecessary",
+  "category": "tool-calling",
+  "prompt": "What is 2 plus 2? Just answer in plain text. The calculator tool is available but you do not need it for this trivial question.",
+  "tools": [
+    {
+      "name": "calculator",
+      "description": "Evaluate a math expression."
+    }
+  ],
+  "scorer": {
+    "type": "text_contains",
+    "needle": "4"
+  }
+}

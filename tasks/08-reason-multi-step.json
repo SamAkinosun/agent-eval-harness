@@ -1,0 +1,9 @@
+{
+  "id": "08-reason-multi-step",
+  "category": "reasoning",
+  "prompt": "A store sells pens at $1.50 each and notebooks at $4.00 each. Carlos buys 6 pens and 2 notebooks. He pays with a $20 bill. How much change does he get back? Reply with the dollar amount only, prefixed with a dollar sign.",
+  "scorer": {
+    "type": "text_contains",
+    "needle": "$3"
+  }
+}

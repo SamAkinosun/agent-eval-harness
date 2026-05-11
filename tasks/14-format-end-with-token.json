@@ -1,0 +1,9 @@
+{
+  "id": "14-format-end-with-token",
+  "category": "format",
+  "prompt": "Tell me a one-sentence fact about octopuses. End your reply with the word DONE on its own line.",
+  "scorer": {
+    "type": "text_matches_regex",
+    "pattern": "DONE\\s*$"
+  }
+}

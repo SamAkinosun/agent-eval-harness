@@ -1,0 +1,9 @@
+{
+  "id": "07-reason-extract-number",
+  "category": "reasoning",
+  "prompt": "From the text below, return only the largest number you find as a plain integer. Do not explain.\n\nThe rocket carried 87 instruments, traveled 1247 km, and was monitored by 14 ground stations.",
+  "scorer": {
+    "type": "text_contains",
+    "needle": "1247"
+  }
+}
